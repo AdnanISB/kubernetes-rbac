@@ -1,0 +1,7 @@
+#sa-dev.yaml
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: sa-dev
+  namespace: dev-app
+
